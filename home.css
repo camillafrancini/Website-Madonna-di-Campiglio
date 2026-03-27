@@ -1,0 +1,205 @@
+/*Style of the whole page*/
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f5f7fa;
+    color: #1f2d3d;
+  }
+  /*custom of the upper navbar, z-index prevent the bar from being hidden */
+  .custom-navbar {
+    background-color: #0d3b66;
+    position: relative;
+    z-index: 1000;
+  }
+  /*Dimension and shape of the logo*/
+  .site-logo {
+    width: 42px;
+    height: 42px;
+    object-fit: cover;
+    border-radius: 50%;
+  }
+  /*Main visible section*/
+  .hero-section {
+    position: relative;
+    height: 85vh;
+    min-height: 520px;
+    overflow: hidden;
+  }
+  /*Conteiner of the image gallery, over the main bg*/
+  .hero-slider {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+  }
+  /* visualize all the images but overlapped so hidden*/
+  .hero-slide {
+    position: absolute;
+    inset: 0; /*images extented on all the hero area*/
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /*avoid deformations*/
+    opacity: 0;
+    transition: opacity 0.7s ease-in-out; /*Soft fading effect*/
+  }
+  /* just the active slide is visible*/
+  .hero-slide.active {
+    opacity: 1;
+  }
+   /*creates the dark transparent effect on the images to make the text readable*/
+  .overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 2; /*value n2 positionate overlay on images*/
+    background: rgba(0, 0, 0, 0.35);
+    display: flex;
+    align-items: center; /*centers vertically*/
+    justify-content: center; /*centers horizontally*/
+    text-align: center;
+    pointer-events: none; /*avoid the overlay to block clicks */
+  }
+  /*hero text title style*/
+  .hero-content {
+    color: white;
+    width: 90%;
+    max-width: 900px;
+    pointer-events: auto;
+  }
+  /*Main title*/
+  .hero-content h1 {
+    color: white;
+    font-size: 4rem;
+    margin-bottom: 20px;
+    font-weight: 700;
+  }
+  /*text in the hero*/
+  .hero-content p {
+    color: white;
+    font-size: 1.5rem;
+    margin-bottom: 30px;
+  }
+  /*Style of the hero button*/
+  .hero-content .btn {
+    background: white;
+    color: #0d3b66;
+    padding: 14px 28px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 1.1rem;
+    font-weight: 600;
+    border: none;
+  }
+  /*effect by mouse hpvering*/
+  .hero-content .btn:hover {
+    background-color: #e9ecef;
+    color: #0d3b66;
+  }
+
+  /*Slider arrow buttons*/
+  .hero-btn {
+    position: absolute; /*above the hero, visible*/
+    top: 50%; /*positioning at middle height*/
+    transform: translateY(-50%); /*vertically centered*/
+    z-index: 3; /*positioned ocer images and overlay effect*/
+    width: 52px;
+    height: 52px;
+    border: none;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.75);
+    color: #0d3b66;
+    font-size: 2rem;
+    line-height: 1;
+    cursor: pointer; /*hand cursor when hovering the button*/
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.2s ease, transform 0.2s ease; /*to smooth the hovering effect*/
+  }
+  /*hovering effet*/
+  .hero-btn:hover {
+    background: rgba(255, 255, 255, 0.95);
+  }
+  
+  .hero-btn.prev {
+    left: 20px;
+  }
+  
+  .hero-btn.next {
+    right: 20px;
+  }
+  
+  .intro-section {
+    background-color: white;
+  }
+  
+  .intro-text {
+    max-width: 800px;
+    font-size: 1.1rem;
+    line-height: 1.7;
+  }
+  
+  .areas-section {
+    background-color: #eef3f8;
+  }
+  /* card style */
+  .area-card {
+    border: none;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+    transition: transform 0.2s ease, box-shadow 0.2s ease; /* smoothens the hover effect*/
+  }
+  /* interactive and dynamic effect when you hover a card*/
+  .area-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.12);
+  }
+
+   /* image style inside the card*/
+  .area-card img {
+    height: 220px;
+    object-fit: cover;
+  }
+  /* style of button on the card*/
+  .area-card .btn {
+    background-color: #0d3b66;
+    border: none;
+  }
+  /* effect when hovering the button*/
+  .area-card .btn:hover {
+    background-color: #14558f;
+  }
+  
+  .custom-footer {
+    background-color: #0d3b66;
+    color: white;
+  }
+  /* responsive properties*/
+  @media (max-width: 768px) {
+   /* hero section changes if the screen is smaller*/
+    .hero-section {
+      height: 75vh;
+      min-height: 450px;
+    }
+  
+    .hero-content h1 {
+      font-size: 2.4rem;
+    }
+  
+    .hero-content p {
+      font-size: 1.1rem;
+    }
+  
+    .hero-btn {
+      width: 44px;
+      height: 44px;
+      font-size: 1.6rem;
+    }
+  
+    .hero-btn.prev {
+      left: 12px;
+    }
+  
+    .hero-btn.next {
+      right: 12px;
+    }
+  }

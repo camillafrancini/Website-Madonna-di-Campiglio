@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>5 Laghi Slopes</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../versanti.css">
+  <link rel="stylesheet" href="piste.css">
+</head>
+<body>
+
+  <header>
+     <!--same navbar of other pagesr-->
+    <nav class="navbar navbar-expand-lg navbar-dark custom-navbar">
+      <!--centers the content-->
+      <div class="container">
+         <!--logo plus name-->
+        <a class="navbar-brand d-flex align-items-center gap-2" href="../index.html">
+          <img src="../immagini_sito/logo.jpg" alt="Madonna di Campiglio logo" class="site-logo">
+          <span>Madonna di Campiglio</span>
+        </a>
+<!--HambMenu button on small screens-->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+<!--opened menu list pushed on the left -->
+        <div class="collapse navbar-collapse" id="mainNavbar">
+          <ul class="navbar-nav ms-auto">
+            <!--just 5Laghi is active-->
+            <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="../spinale.html">Spinale</a></li>
+            <li class="nav-item"><a class="nav-link" href="../pradalago.html">Pradalago</a></li>
+            <li class="nav-item"><a class="nav-link" href="../groste.html">Grostè</a></li>
+            <li class="nav-item"><a class="nav-link active" href="../5laghi.html">5 Laghi</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+<!--big initial bg image-->
+  <section class="subpage-hero" style="background-image: url('../immagini_sito/piste_5laghi.jpg');">
+    <div class="subpage-hero-overlay">
+      <div class="container subpage-hero-content">
+        <h1>5 Laghi Slopes</h1>
+        <p>Explore the main ski runs of the 5 Laghi area.</p>
+      </div>
+    </div>
+  </section>
+
+  <main class="container py-5">
+    <section class="content-card">
+      <div class="section-heading">
+        <h2>Slope overview</h2>
+        <p>
+          The 5 Laghi area features some of the most popular descents in Madonna di Campiglio,
+          with a mix of scenic slopes and more dynamic runs for confident skiers.
+        </p>
+      </div>
+
+      <div class="table-responsive">
+        <table class="table custom-table align-middle mb-0">
+          <thead>
+            <tr>
+              <th>Slope</th>
+              <th>Difficulty</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>5 Laghi</td>
+              <td>Red</td>
+            </tr>
+            <tr>
+                <td>Gendarme</td>
+                <td>Blue</td>
+              </tr>
+              <tr>
+                <td>Ski Weg Patascoss</td>
+                <td>Blue</td>
+              </tr>
+              <tr>
+                <td>Nambino</td>
+                <td>Red</td>
+              </tr>
+            <tr>
+              <td>Fis 3-Tre</td>
+              <td>Black</td>
+            </tr>
+            <tr>
+              <td>Patascoss</td>
+              <td>Red</td>
+            </tr>
+            <tr>
+                <td>Centenario</td>
+                <td>Red</td>
+              </tr>
+              <tr>
+                <td>Pancugolo</td>
+                <td>Black</td>
+              </tr>
+              <tr>
+                <td>Miramonti</td>
+                <td>Black</td>
+              </tr>
+              <tr>
+                <td>Canalino 5Laghi</td>
+                <td>Black</td>
+              </tr>
+              <td>5 Laghi - Variante 1</td>
+              <td>Black</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+     <!--button back to spinale-->
+    <section class="back-link-wrapper text-center">
+      <a href="../5laghi.html" class="btn btn-primary custom-back-btn">Back to 5 Laghi</a>
+    </section>
+  </main>
+
+  <footer class="text-center py-4 custom-footer">
+    <p class="mb-0">Web Communication Project by Camilla Francini — Madonna di Campiglio Ski Area</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

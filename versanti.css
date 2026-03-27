@@ -1,0 +1,83 @@
+/* General style of the whole page*/
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f5f7fa;
+    color: #1f2d3d;
+  }
+  /* personalized navbar */
+  .custom-navbar {
+    background-color: #0d3b66;
+  }
+  /* style of gthe logo*/
+  .site-logo {
+    width: 42px;
+    height: 42px;
+    object-fit: cover;
+    border-radius: 50%;
+  }
+  
+  .area-hero {
+    height: 65vh;
+    background-size: cover; /* the bg image covers all the section*/
+    background-position: center;
+    position: relative;
+  }
+  /* overlay on the hero image and centre */
+  .area-overlay {
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.45);
+    display: flex;
+    align-items: center;
+  }
+  /*text inside the hero is white*/
+  .area-hero-content {
+    color: white;
+  }
+  
+  .area-intro {
+    background-color: white;
+  }
+  
+  .area-text {
+    max-width: 850px;
+    font-size: 1.1rem;
+    line-height: 1.7; /*space between the rows to imptove readability*/
+  }
+  /* section separated from the hero*/
+  .categories-section {
+    background-color: #eef3f8;
+  }
+  /* rules 4 card style*/
+  .category-card {
+    border: none;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+    transition: transform 0.2s ease, box-shadow 0.2s ease; /* smoothens the hpver effect*/
+  }
+  /* interactive properties of cards */
+  .category-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.12);
+  }
+  /* ruules for images inside th card*/
+  .category-card img {
+    height: 220px;
+    object-fit: cover;
+  }
+  /* style of buttons inside the card*/
+  .category-card .btn {
+    background-color: #0d3b66;
+    border: none;
+  }
+  /* hover effect on card button*/
+  .category-card .btn:hover {
+    background-color: #14558f;
+  }
+  
+  .custom-footer {
+    background-color: #0d3b66;
+    color: white;
+  }

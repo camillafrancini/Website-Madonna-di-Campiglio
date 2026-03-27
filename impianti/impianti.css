@@ -1,0 +1,129 @@
+/* general style of the whole page*/
+body {
+    background-color: #f5f7fa;
+    color: #1f2d3d;
+  }
+  /* rules for dimension and center of the hero*/
+  .subpage-hero {
+    height: 42vh;
+    min-height: 280px;
+    position: relative;
+    background-size: cover;
+    background-position: center;
+  }
+  /*set the image as bg */
+  .spinale-lifts-hero {
+    background-image: url("../immagini_sito/cabina_spinale.jpg");
+  }
+    /* dark transparent effect on the hero img*/
+  .subpage-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.42);
+    display: flex;
+    align-items: center;
+  }
+    /* text color inside the hero*/
+  .subpage-hero-content {
+    color: white;
+  }
+    /* rules for the hero title*/
+  .subpage-hero-content h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+  }
+  /* rules for the hero paragraph*/
+  .subpage-hero-content p {
+    font-size: 1.15rem;
+    margin-bottom: 0;
+    max-width: 700px;
+  }
+  /* rules for the card style*/
+  .content-card {
+    background: white;
+    border-radius: 16px;
+    padding: 32px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  }
+  
+  .section-heading {
+    text-align: center;
+    margin-bottom: 28px;
+  }
+  
+  .section-heading h2 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+  }
+  
+  .section-heading p {
+    max-width: 760px;
+    margin: 0 auto;
+    line-height: 1.7;
+    color: #4a5a6a;
+  }
+  /* to personalize the table*/
+  .custom-table {
+    border-radius: 12px;
+    overflow: hidden;
+    margin-top: 10px;
+  }
+  /* rules for the table header*/
+  .custom-table thead th {
+    background-color: #0d3b66;
+    color: white;
+    border: none;
+    padding: 16px;
+    font-weight: 600;
+  }
+   /* rules for the table cells*/
+  .custom-table tbody td {
+    padding: 16px;
+    vertical-align: middle;
+  }
+  
+  /*space above back button */
+  .back-link-wrapper {
+    margin-top: 28px;
+  }
+   /* rules for the button style*/
+  .custom-back-btn {
+    background-color: #0d3b66;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 10px;
+    font-weight: 600;
+  }
+   /*effect when hovering the button*/
+  .custom-back-btn:hover {
+    background-color: #14558f;
+  }
+  /*responsive properties*/
+  @media (max-width: 768px) {
+    .subpage-hero {
+      height: 34vh;
+      min-height: 220px;
+    }
+  
+    .subpage-hero-content h1 {
+      font-size: 2.2rem;
+    }
+  
+    .subpage-hero-content p {
+      font-size: 1rem;
+    }
+  
+    .content-card {
+      padding: 20px;
+    }
+  
+    .section-heading h2 {
+      font-size: 1.6rem;
+    }
+  
+    .custom-table thead th,
+    .custom-table tbody td {
+      padding: 12px;
+    }
+  }

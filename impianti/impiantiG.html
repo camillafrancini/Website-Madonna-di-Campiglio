@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grostè Lifts</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../versanti.css">
+  <link rel="stylesheet" href="impianti.css">
+</head>
+<body>
+
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark custom-navbar">
+      <!--bootstrap class-->
+      <div class="container">
+        <!--logo linked to the home page-->
+        <a class="navbar-brand d-flex align-items-center gap-2" href="../index.html">
+          <img src="../immagini_sito/logo.jpg" alt="Madonna di Campiglio logo" class="site-logo">
+          <span>Madonna di Campiglio</span>
+        </a>
+<!--HambMenu for smaller screens-->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+<!--content inside the hambmenu-->
+        <div class="collapse navbar-collapse" id="mainNavbar">
+          <ul class="navbar-nav ms-auto">
+            <!--links inside the menu-->
+            <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="../spinale.html">Spinale</a></li>
+            <li class="nav-item"><a class="nav-link" href="../pradalago.html">Pradalago</a></li>
+            <li class="nav-item"><a class="nav-link active" href="../groste.html">Grostè</a></li>
+            <li class="nav-item"><a class="nav-link" href="../5laghi.html">5 Laghi</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <section class="subpage-hero" style="background-image: url('../immagini_sito/cabina_groste.jpg');">
+    <div class="subpage-hero-overlay">
+      <div class="container subpage-hero-content">
+        <h1>Grostè Lifts</h1>
+        <p>Discover the main lift facilities serving the Grostè ski area.</p>
+      </div>
+    </div>
+  </section>
+
+  <main class="container py-5">
+    <section class="content-card">
+      <div class="section-heading">
+        <h2>Lift overview</h2>
+        <p>
+          The Grostè area provides access to higher-altitude skiing and panoramic routes,
+          with fast lifts connecting major sectors of the mountain.
+        </p>
+      </div>
+
+      <div class="table-responsive">
+        <table class="table custom-table align-middle mb-0">
+          <thead>
+            <tr>
+              <th>Lift</th>
+              <th>Type</th>
+              <th>Capacity</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Cabinovia Grostè</td>
+              <td>Gondola lift</td>
+              <td>8 seats</td>
+            </tr>
+            <tr>
+              <td>Grostè Express</td>
+              <td>Chairlift</td>
+              <td>6 seats</td>
+            </tr>
+            <tr>
+              <td>Rododendro Express</td>
+              <td>Chairlift</td>
+              <td>4 seats</td>
+            </tr>
+            <tr>
+              <td>Fortini-Grostè</td>
+              <td>Chairlift</td>
+              <td>6 seats</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+<!--Button Back to Groste-->
+    <section class="back-link-wrapper text-center">
+      <a href="../groste.html" class="btn btn-primary custom-back-btn">Back to Grostè</a>
+    </section>
+  </main>
+
+  <footer class="text-center py-4 custom-footer">
+    <p class="mb-0">Web Communication Project by Camilla Francini — Madonna di Campiglio Ski Area</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

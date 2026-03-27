@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spinale Mountain Huts</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../versanti.css">
+  <link rel="stylesheet" href="rifugi.css">
+</head>
+<body>
+
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark custom-navbar">
+      <!--Bootstrap class which centers contents-->
+      <div class="container">
+        <!--logo linked ti the home page-->
+        <a class="navbar-brand d-flex align-items-center gap-2" href="../index.html">
+          <img src="../immagini_sito/logo.jpg" alt="Madonna di Campiglio logo" class="site-logo">
+          <span>Madonna di Campiglio</span>
+        </a>
+      <!--HambMenu on small screens-->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+      <!--HambMenu links pushed to the right-->
+        <div class="collapse navbar-collapse" id="mainNavbar">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link active" href="../spinale.html">Spinale</a></li>
+            <li class="nav-item"><a class="nav-link" href="../pradalago.html">Pradalago</a></li>
+            <li class="nav-item"><a class="nav-link" href="../groste.html">Grostè</a></li>
+            <li class="nav-item"><a class="nav-link" href="../5laghi.html">5 Laghi</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <section class="subpage-hero" style="background-image: url('../immagini_sito/chalet_spinale.jpg');">
+    <div class="subpage-hero-overlay">
+      <div class="container subpage-hero-content">
+        <h1>Spinale Mountain Huts</h1>
+        <p>Discover the best mountain huts and dining spots in the Spinale area.</p>
+      </div>
+    </div>
+  </section>
+  <!--Info section gives spaces and general style to that section-->
+  <main class="info-section">
+    <div class="container">
+      <div class="section-heading">
+        <h2>Where to stop and eat</h2>
+        <p>
+          The Spinale area offers elegant chalets and panoramic mountain huts,
+          perfect for a break between ski runs.
+        </p>
+      </div>
+    <!--Bootstrap responsive grid-->
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card hut-card">
+            <img src="../immagini_sito/spinale2.jpg" alt="Chalet Spinale">
+            <div class="card-body">
+              <h3 class="card-title">Chalet Spinale</h3>
+              <p class="hut-meta">Restaurant · Panoramic terrace</p>
+              <p class="card-text">
+                One of the most elegant dining spots in the ski area, ideal for a stylish lunch with mountain views.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card hut-card">
+            <img src="../immagini_sito/montagnoli.jpg" alt="Montagnoli Hut">
+            <div class="card-body">
+              <h3 class="card-title">Malga Montagnoli</h3>
+              <p class="hut-meta">Mountain hut · Traditional cuisine</p>
+              <p class="card-text">
+                A classic alpine stop, appreciated for its warm atmosphere and convenient location on the slopes.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card hut-card">
+            <img src="../immagini_sito/forte.jpg" alt="Nube d'Oro Chalet">
+            <div class="card-body">
+              <h3 class="card-title">Al Forte</h3>
+              <p class="hut-meta">Restaurant & Bar</p>
+              <p class="card-text">
+                A practical stop for coffee, snacks and short breaks before heading back onto the slopes.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="back-link-wrapper">
+        <a href="../spinale.html" class="btn btn-primary custom-back-btn">Back to Spinale</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="text-center py-4 custom-footer">
+    <p class="mb-0">Web Communication Project by Camilla Francini — Madonna di Campiglio Ski Area</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
